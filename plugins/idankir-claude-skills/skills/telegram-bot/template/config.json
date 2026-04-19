@@ -1,0 +1,10 @@
+{
+  "agentName": "my agent",
+  "workdir": "",
+  "model": "sonnet",
+  "botToken": "",
+  "whitelist": [],
+  "permissionMode": "bypassPermissions",
+  "systemPromptAppend": "",
+  "openaiApiKey": ""
+}
